@@ -1,4 +1,3 @@
-# diamondz-to-hear
-audio food to listen to and come back to
+# Diamondz To Hear
 
-1. https://www.youtube.com/watch?v=uGB7snxFN5Q&t=1709s&ab_channel=Nellow
+audio food to listen to and come back to
